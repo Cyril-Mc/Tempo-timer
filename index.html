@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Timer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="timer">
+    <input id="title" type="text" maxlength="40" placeholder="Title" autocomplete="off" aria-label="Timer title">
+    <div class="mode-label" id="modeLabel">Descending</div>
+
+    <div id="display" aria-live="off">
+      <span class="unit selected" id="mm">00</span><span class="sep">:</span><span class="unit" id="ss">00</span>
+    </div>
+    <div class="labels" id="labels">Editing: minutes</div>
+
+    <div id="clockWrap">
+      <div class="clock-time" id="clockTime">00:00:00</div>
+      <div class="clock-date" id="clockDate"></div>
+    </div>
+
+
+
+
+
+    <div class="row">
+      <button id="startBtn" class="primary">Start</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+    <div class="touch" id="touch">
+      <div class="pad touch-edit">
+        <button data-act="left" aria-label="Select minutes">Min</button>
+        <button data-act="right" aria-label="Select seconds">Sec</button>
+        <button data-act="down" aria-label="Decrease">−</button>
+        <button data-act="up" aria-label="Increase">+</button>
+      </div>
+      <div class="opts">
+        <button data-act="desc" class="touch-edit on">Descending</button>
+        <button data-act="asc" class="touch-edit">Ascending</button>
+        <button data-act="clock" id="clockBtn">Clock</button>
+      </div>
+    </div>
+  </main>
+
+  <p class="hint">← → select · ↑ ↓ change · D descending · A ascending · Space start or pause · R reset · C clock</p>
+
+  <div id="alert" role="alert"><span>Time’s Up!</span></div>
+
+<script src="script.js"></script>
+</body>
+</html>
