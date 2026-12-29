@@ -2,7 +2,7 @@
 
 A keyboard-friendly timer built with plain HTML, CSS and JavaScript. Set minutes and seconds with the arrow keys, count up or down, name your timer, switch to a live clock, and get a big blinking **Time's Up!** alert when the time runs out. It also works on phones, with on-screen controls.
 
-**Live demo:** https://Cyril-Mc.github.io/keyboard-timer/
+**Live demo:** https://Cyril-Mc.github.io/Tempo-timer/
 
 <!-- Add a screenshot or short screen recording here, for example:
 ![Keyboard Timer screenshot](screenshot.png)
